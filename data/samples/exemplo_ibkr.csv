@@ -1,0 +1,9 @@
+Statement,Header,Field Name,Field Value
+Statement,Data,BrokerName,Interactive Brokers
+Trades,Header,DataDiscriminator,Asset Category,Currency,Symbol,Date/Time,Quantity,T. Price,C. Price,Proceeds,Comm/Fee,Basis,Realized P/L,MTM P/L,Code
+Trades,Data,Order,Stocks,USD,AAPL,"2023-01-15, 09:30:00",50,132.50,132.50,-6625.00,-1.50,6626.50,0,0,O
+Trades,Data,Order,Stocks,USD,AAPL,"2023-07-20, 10:15:00",-30,192.80,192.80,5784.00,-1.00,-3977.25,1805.75,0,C
+Trades,Data,Order,Stocks,USD,MSFT,"2023-02-10, 09:45:00",20,252.75,252.75,-5055.00,-1.50,5056.50,0,0,O
+Dividends,Header,Currency,Date,Description,Amount
+Dividends,Data,USD,2023-03-10,AAPL (US0378331005) Cash Dividend USD 0.23 per Share,11.50
+Dividends,Data,USD,2023-06-15,MSFT (US5949181045) Cash Dividend USD 0.68 per Share,13.60
